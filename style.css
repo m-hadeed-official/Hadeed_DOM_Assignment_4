@@ -1,0 +1,5 @@
+.highlight{background-color: lightgreen;}
+.active-btn{background-color: red; color: white; border: 2px solid blue;}
+button{font-size: 1.4rem; padding: 10px 15px; margin-bottom: 5px;}
+p{font-size: 1.5rem; inline-size: 40ch; padding: 10px 15px; border-radius: 15px;}
+.dark_mode{background-color: rgb(14, 14, 14); color: white ;}
